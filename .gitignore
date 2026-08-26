@@ -1,0 +1,5 @@
+config.toml
+captures/
+__pycache__/
+*.pyc
+.venv/
